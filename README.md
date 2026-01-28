@@ -2,6 +2,9 @@
 
 A web-based implementation of the classic **Rush Hour** puzzle game.
 
+🎮 **Play the game online:**  
+👉 https://miri0504166.github.io/rush-hour-game/
+
 The goal is simple — free the red car.  
 The challenge? Getting there won’t be easy.
 
