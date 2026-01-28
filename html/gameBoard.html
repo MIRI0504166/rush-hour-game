@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/gameBoard.css">
+</head>
+<body onload="setColorsArray()">
+    <h1 class="RUSHOUR">RUSHOUR</h1>
+    <div id="statusDiv">
+        <h2 id="numStage"></h2>
+        <h2 id="timer"><span>00:00</span></h2>
+    </div>
+    <div id="divOtef">
+        <div id="stages">
+            
+            <div onclick="showShlavim(1)" id="stage1" >
+                <h2>stage</h2> <h2>1</h2>
+            </div>
+            <div id="s1">
+                <div id="card1" onclick="selectionCard(this)">01</div>
+                <div id="card2" onclick="selectionCard(this)">02</div>
+                <div id="card3" onclick="selectionCard(this)">03</div>
+                <div id="card4" onclick="selectionCard(this)">04</div>
+                <div id="card5" onclick="selectionCard(this)">05</div>
+                <div id="card6" onclick="selectionCard(this)">06</div>
+                <div id="card7" onclick="selectionCard(this)">07</div>
+                <div id="card8" onclick="selectionCard(this)">08</div>
+                <div id="card9" onclick="selectionCard(this)">09</div>
+                <div id="card10" onclick="selectionCard(this)">10</div>
+            </div>
+            <div id="stage2" onclick="showShlavim(11)">
+                <h2>stage</h2> <h2>2</h2>
+            </div>
+            <div id="s2">
+                <div id="card11" onclick="selectionCard(this)">11</div>
+                <div id="card12" onclick="selectionCard(this)">12</div>
+                <div id="card13" onclick="selectionCard(this)">13</div>
+                <div id="card14" onclick="selectionCard(this)">14</div>
+                <div id="card15" onclick="selectionCard(this)">15</div>
+                <div id="card16" onclick="selectionCard(this)">16</div>
+                <div id="card17" onclick="selectionCard(this)">17</div>
+                <div id="card18" onclick="selectionCard(this)">18</div>
+                <div id="card19" onclick="selectionCard(this)">19</div>
+                <div id="card20" onclick="selectionCard(this)">20</div>
+            </div>
+            <div id="stage3" onclick="showShlavim(21)">
+                <h2>stage</h2> <h2>3</h2>
+            </div>
+            <div id="s3">
+                <div id="card21" onclick="selectionCard(this)">21</div>
+                <div id="card22" onclick="selectionCard(this)">22</div>
+                <div id="card23" onclick="selectionCard(this)">23</div>
+                <div id="card24" onclick="selectionCard(this)">24</div>
+                <div id="card25" onclick="selectionCard(this)">25</div>
+                <div id="card26" onclick="selectionCard(this)">26</div>
+                <div id="card27" onclick="selectionCard(this)">27</div>
+                <div id="card28" onclick="selectionCard(this)">28</div>
+                <div id="card29" onclick="selectionCard(this)">29</div>
+                <div id="card30" onclick="selectionCard(this)">30</div>
+            </div>
+            <div id="stage4" onclick="showShlavim(31)">
+                <h2>stage</h2> <h2>4</h2>
+            </div>
+            <div id="s4">
+                <div id="card31" onclick="selectionCard(this)">31</div>
+                <div id="card32" onclick="selectionCard(this)">32</div>
+                <div id="card33" onclick="selectionCard(this)">33</div>
+                <div id="card34" onclick="selectionCard(this)">34</div>
+                <div id="card35" onclick="selectionCard(this)">35</div>
+                <div id="card36" onclick="selectionCard(this)">36</div>
+                <div id="card37" onclick="selectionCard(this)">37</div>
+                <div id="card38" onclick="selectionCard(this)">38</div>
+                <div id="card39" onclick="selectionCard(this)">39</div>
+                <div id="card40" onclick="selectionCard(this)">40</div>
+            </div>
+        </div>
+        <div id="outt11">
+            <div id="out">
+
+                <div id="board" onclick="clickOnBoard(event)">
+                    <div id="square1"></div>
+                    <div id="square2"></div>
+                    <div id="square3"></div>
+                    <div id="square4"></div>
+                    <div id="square5"></div>
+                    <div id="square6"></div>
+                    <div id="square7"></div>
+                    <div id="square8"></div>
+                    <div id="square9"></div>
+                    <div id="square10"></div>
+                    <div id="square11"></div>
+                    <div id="square12"></div>
+                    <div id="square13"></div>
+                    <div id="square14"></div>
+                    <div id="square15"></div>
+                    <div id="square16"></div>
+                    <div id="square17"></div>
+                    <div id="square18"></div>
+                    <div id="square19"></div>
+                    <div id="square20"></div>
+                    <div id="square21"></div>
+                    <div id="square22"></div>
+                    <div id="square23"></div>
+                    <div id="square24"></div>
+                    <div id="square25"></div>
+                    <div id="square26"></div>
+                    <div id="square27"></div>
+                    <div id="square28"></div>
+                    <div id="square29"></div>
+                    <div id="square30"></div>
+                    <div id="square31"></div>
+                    <div id="square32"></div>
+                    <div id="square33"></div>
+                    <div id="square34"></div>
+                    <div id="square35"></div>
+                    <div id="square36"></div>
+                </div>
+                <div id="outBorders">
+                    <div id="border1"></div>
+                    <div id="border2"><h2>exit</h2></div>
+                    <div id="border3"></div>
+                </div>
+            </div>
+        </div>
+        <div id="respon">
+        </div>
+    </div>
+    <script src="../js/gameBoard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/enter.css">
+</head>
+
+<body >
+    <h1 class="RUSHOUR">RUSHOUR</h1>
+    <div id="status">
+        <div onclick="createCountFunc()" id="createCount">צור חשבון</div>
+        <div onclick="enterCountFunc()" id="enterCount">התחבר</div>
+    </div>
+    <form action="../html/gameBoard.html" id="form">
+        <label for="name" onclick="f55(this)">שם משתמש</label>
+        <input type="text" id="name" required>
+        <label for="email" id="mail">מייל</label>
+        <input type="email" id="email"  >
+        <label for="passWord">סיסמה</label>
+        <input type="password" id="passWord" required >
+        <input id="send" type="submit">
+    </form>
+    <script src="../js/enter.js"></script>
+</body>
+
+</html>
